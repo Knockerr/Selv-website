@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "tailwindcss/theme.css" layer(theme);
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@source not inline("container collapse component");
+
+@font-face {
+  font-family: "Cal Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/CalSans-SemiBold.woff2") format("woff2");
+}
+
+:root {
+  --background: #000308;
+  --background-alt: #111825;
+  --background-dark: #090909;
+  --background-light: #121418;
+
+  --emphasized: #6e41e2;
+
+  --dangerous: rgb(255, 45, 45);
+  --dangerous-alt: rgb(221, 78, 78);
+  --success: rgb(129, 162, 255);
+
+  --foreground: hsl(222, 20%, 95%);
+  --foreground-alt: hsl(220, 12%, 68%);
+
+  --muted: hsl(222, 25%, 15%);
+  --muted-foreground: hsla(224, 22%, 90%, 0.3);
+
+  --border: hsl(222, 20%, 90%);
+  --border-input: hsla(222, 20%, 90%, 0.16);
+  --border-input-hover: hsla(222, 20%, 90%, 0.38);
+  --border-card: hsla(222, 20%, 90%, 0.09);
+}
+
+:root ::-webkit-scrollbar {
+  display: none;
+}
