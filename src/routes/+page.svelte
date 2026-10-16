@@ -65,9 +65,15 @@
 				/>
 			</div>
 		</div>
-	</section>
-	<section>
 		<div class="h-50"></div>
+	</section>
+	<section class="videoOverviewSection">
+		<video controls width="100%" class="softwareVideoOverview">
+			<source
+				src="https://vpopvofmzzygdjkuqsvc.supabase.co/storage/v1/object/public/Bucket/export-1792186810821.mp4"
+				type="video/mp4"
+			/>
+		</video>
 	</section>
 </div>
 
@@ -126,5 +132,20 @@
 		display: grid;
 		grid-template-columns: 1fr 1fr;
 		grid-template-rows: 1fr 1fr;
+	}
+
+	.videoOverviewSection {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+	}
+
+	.softwareVideoOverview {
+		width: 80%;
+		border-radius: 30px;
+	}
+
+	.softwareVideoOverview:fullscreen {
+		border-radius: 0;
 	}
 </style>

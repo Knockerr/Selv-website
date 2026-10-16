@@ -30,6 +30,7 @@
 <style>
 	.footer {
 		width: 100%;
+		margin-top: 50px;
 		padding: 20px 0;
 		background-color: var(--background-light);
 		display: flex;
