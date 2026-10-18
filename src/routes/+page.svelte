@@ -1,4 +1,5 @@
 <script>
+	import { goto } from '$app/navigation';
 	import Button from '$lib/component/baseComponent/Button.svelte';
 	import FeatureItem from '$lib/component/FeatureItem.svelte';
 	import RoundedButton from '$lib/component/RoundedButton.svelte';
@@ -12,7 +13,7 @@
 			<span class="hero-subtitle">
 				Le premier logiciel de gestion de serveurs auto-hébergés destiné aux débutants.
 			</span>
-			<RoundedButton style="margin: 40px 0;">Téléchargement</RoundedButton>
+			<RoundedButton onclick={() => {goto("/downloads")}} style="margin: 40px 0;">Téléchargement</RoundedButton>
 		</div>
 		<span>
 			NOM DU LOGICIEL vous permet de créer des serveurs minecraft hébergés sur votre propre pc
