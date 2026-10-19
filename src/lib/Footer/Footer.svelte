@@ -23,7 +23,9 @@
 	</div>
 	<div class="footerEnd">
 		<span> © 2026 NOM LOGICIEL </span>
-		<span> Open source </span>
+		<span
+			>Selv n’est pas affilié à Mojang ni à Microsoft. Minecraft est une marque de Mojang AB.</span
+		>
 	</div>
 </div>
 
@@ -31,10 +33,10 @@
 	.footer {
 		width: 100%;
 		margin-top: 50px;
-		padding: 20px 0;
 		background-color: var(--background-light);
 		display: flex;
 		flex-direction: column;
+		gap: 20px;
 	}
 
 	.footerNav {
@@ -44,6 +46,7 @@
 		align-items: center;
 		justify-content: space-evenly;
 		box-sizing: border-box;
+		padding-top: 30px;
 	}
 
 	.footerEnd {
@@ -51,6 +54,11 @@
 		flex-direction: row;
 		justify-content: space-between;
 		padding: 10px 20px;
+		gap: 15px;
+	}
+
+	.footerEnd > span {
+		color: var(--foreground-alt);
 	}
 
 	span {
