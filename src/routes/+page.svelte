@@ -87,7 +87,6 @@
 				/>
 			</div>
 		</div>
-		<div class="h-50"></div>
 	</section>
 	<section class="comparaisonSection">
 		<h2>Pourquoi Selv?</h2>
@@ -96,7 +95,8 @@
 	<section class="faqSection">
 		<h2>FAQ</h2>
 		<p>
-			Les réponses aux questions que vous pourriez avoir sur le service. Si vous avez une interrogation dont la réponse n'est pas présente ici, n'hésitez pas à la poser sur le discord!
+			Les réponses aux questions que vous pourriez avoir sur le service. Si vous avez une
+			interrogation dont la réponse n'est pas présente ici, n'hésitez pas à la poser sur le discord!
 		</p>
 		<FaqAccordion />
 	</section>
@@ -109,6 +109,11 @@
 		width: 100%;
 		gap: 150px;
 		padding-bottom: 50px;
+	}
+
+	section {
+		display: flex;
+		flex-direction: column;
 	}
 
 	.presentationSec {
@@ -140,18 +145,38 @@
 
 	span {
 		color: var(--foreground);
+		max-width: 90dvw;
 	}
 
 	.hero {
 		font-size: 4.5rem;
 		font-weight: 600;
-		max-width: 95%;
+		max-width: 95dvw;
 		text-align: center;
+	}
+
+	@media (max-width: 550px) {
+		.hero {
+			font-size: 2.5rem;
+		}
+
+		h2 {
+			font-size: 2rem !important;
+		}
 	}
 
 	.hero-subtitle {
 		font-size: 1.4rem;
 		font-weight: 500;
+		max-width: 90dvw;
+		text-align: center;
+	}
+
+	@media (max-width: 550px) {
+		.hero-subtitle {
+			font-weight: 400;
+			font-size: 1.2rem;
+		}
 	}
 
 	.badges {
@@ -165,16 +190,35 @@
 		font-size: 3rem;
 		font-weight: 600;
 		margin-bottom: 30px;
+		max-width: 100%;
 	}
 
 	.featuresContainer {
-		height: 500px;
-		width: 100%;
-		box-sizing: border-box;
-		gap: 100px;
 		display: grid;
-		grid-template-columns: 1fr 1fr;
-		grid-template-rows: 1fr 1fr;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 60px;
+		width: 100%;
+		margin-inline: auto;
+		box-sizing: border-box;
+		padding-inline: 24px;
+	}
+
+	.featuresContainer > * {
+		min-width: 0;
+	}
+
+	@media (max-width: 1400px) {
+		.featuresContainer {
+			grid-template-columns: minmax(0, 1fr);
+			gap: 40px;
+			justify-items: center;
+
+			padding-inline: 20px;
+		}
+
+		.featuresContainer > div {
+			max-width: 80%;
+		}
 	}
 
 	.videoOverviewSection {
@@ -184,7 +228,7 @@
 	}
 
 	.softwareVideoOverview {
-		width: 80%;
+		width: 80dvw;
 		border-radius: 30px;
 	}
 
@@ -202,7 +246,7 @@
 		align-items: flex-start;
 	}
 
-	.faqSection{
+	.faqSection {
 		display: flex;
 		flex-direction: column;
 		align-items: center;

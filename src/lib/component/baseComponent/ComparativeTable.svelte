@@ -3,7 +3,7 @@
 	import Icon from './Icon.svelte';
 	import Table from './Table.svelte';
 
-	const { characteristics = [], content = [] } = $props();
+	const { characteristics = [], content = [], ...other} = $props();
 	// Characteristic is an array of the different characteristic displayed on the left
 	// content is of the following format: [{colName<str>, items<array>}] where items
 	//  is an array of 0s and 1s (0=feature not present, 1=present)
@@ -12,7 +12,7 @@
 	const range = (array) => [...Array(array.length).keys()];
 </script>
 
-<Table width="50%">
+<Table {...other}>
 	<thead>
 		<tr>
 			{#each allNames as name}

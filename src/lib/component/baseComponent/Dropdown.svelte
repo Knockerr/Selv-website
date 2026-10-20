@@ -16,7 +16,7 @@
   */
 
 	const itemsClass =
-		'flex h-fit rounded-[8px] select-none items-center py-3 pl-3 pr-1.5 text-sm font-medium hover:bg-gray-500 hover:cursor-pointer';
+		'flex h-fit rounded-[8px] select-none items-center py-3 pl-3 pr-1.5 text-sm font-medium hover:bg-gray-500 active:bg-gray-500 hover:cursor-pointer';
 
 	function getLabelColor(dangerous) {
 		if (!dangerous) return 'var(--text-foreground)';

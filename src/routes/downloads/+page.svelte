@@ -41,7 +41,7 @@
 							<td>Quantité de RAM</td>
 							<td>RAM attribuable au serveur</td>
 							<td>Capacité du serveur</td>
-							<td>Nombre de joueur maximal du serveur</td>
+							<td>Nb de joueurs max.</td>
 						</tr>
 					</thead>
 
@@ -55,7 +55,7 @@
 						<tr>
 							<td>16Go</td>
 							<td>8-10Go</td>
-							<td>Serveur avec plusieurs plugins ou mods</td>
+							<td>Plusieurs plugins ou mods</td>
 							<td>5-20 joueurs</td>
 						</tr>
 						<tr>
@@ -125,12 +125,20 @@
 		}
 	}
 
+	
+	@media (max-width: 550px) {
+		h2 {
+			font-size: 2.5rem !important;
+		}
+	}
+
 	h1 {
 		color: var(--foreground);
 		padding-top: 30px;
 		font-size: 4rem;
 		font-weight: 600;
 	}
+
 	h2 {
 		color: var(--foreground);
 		padding-top: 30px;
@@ -149,16 +157,35 @@
 		font-size: 1.2rem;
 		max-width: 40vw;
 		text-align: center;
+
+		padding: 20px 0;
+	}
+
+	@media (max-width: 550px) {
+		h1 {
+			font-size: 2.5rem;
+		}
+
+		.subtitle {
+			font-size: 1rem;
+			max-width: 80%;
+		}
 	}
 
 	p {
 		color: var(--foreground-alt);
-		font-size: 1.2rem;
+		font-size: 1.2srem;
 	}
 
 	.howToUse {
 		display: flex;
 		flex-direction: column;
 		gap: 100px;
+	}
+
+		@media (max-width: 550px) {
+		.howToUse {
+			gap: 40px;
+		}
 	}
 </style>

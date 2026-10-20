@@ -1,14 +1,17 @@
 <script>
-	const { width, children } = $props();
+	const { width, children, ...other } = $props();
 </script>
 
-<table style:width>
-	{@render children?.()}
-</table>
+<div class="tableContainer" {...other}>
+	<table>
+		{@render children?.()}
+	</table>
+</div>
 
 <style>
 	table {
 		width: 100%;
+		min-width: fit-content;
 		border-collapse: separate;
 		border-spacing: 0;
 		border: 1px solid var(--border-alt);
@@ -16,6 +19,19 @@
 		overflow: hidden;
 		background: #111827;
 		color: var(--foreground);
+	}
+
+	@media (max-width: 550px) {
+		.tableContainer{
+			max-width: 100% !important;
+		}
+	}
+
+	.tableContainer {
+		width: 95%;
+		max-width: 95dvw;
+		overflow-x: auto;
+		border-radius: 12px;
 	}
 
 	table :global(thead) {

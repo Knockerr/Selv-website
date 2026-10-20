@@ -1,7 +1,12 @@
 <script>
 	import ComparativeTable from './baseComponent/ComparativeTable.svelte';
 
-	const characteristics = ['Gratuité', 'Adresse de connexion', 'Données sur son propre pc', 'Interface de gestion'];
+	const characteristics = [
+		'Gratuité',
+		'Adresse de connexion',
+		'Données sur son propre pc',
+		'Interface de gestion'
+	];
 
 	const tableContent = [
 		{
@@ -23,4 +28,4 @@
 	];
 </script>
 
-<ComparativeTable {characteristics} content={tableContent} />
+<ComparativeTable {characteristics} content={tableContent} style="max-width: 70%" />

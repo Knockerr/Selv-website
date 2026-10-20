@@ -15,7 +15,7 @@
 	<div class="contentContainer">
 		{@render children()}
 	</div>
-	<Footer/>
+	<Footer />
 </div>
 
 <style>
@@ -25,12 +25,18 @@
 		align-items: center;
 		background-color: var(--background);
 		min-height: 100vh;
-		width: 100vw;
+		width: 100dvw;
 		overflow-x: hidden;
 	}
 
 	.contentContainer {
-		width: 1350px;
+		width: 70dvw;
 		height: 100%;
+	}
+
+	@media (max-width: 550px) {
+		.contentContainer {
+			width: 95dvw;
+		}
 	}
 </style>

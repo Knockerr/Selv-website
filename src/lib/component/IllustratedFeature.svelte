@@ -28,6 +28,13 @@
 		justify-content: space-between;
 	}
 
+	@media (max-width: 550px) {
+		.illustratedFeature {
+			flex-direction: column;
+			gap: 20px;
+		}
+	}
+
 	.textualInformations {
 		display: flex;
 		flex-direction: column;
@@ -51,6 +58,17 @@
 		gap: 10px;
 	}
 
+	@media (max-width: 550px) {
+		.title{
+			font-size: 2rem;
+		}
+
+		.text,
+		.text :global(p) {
+			max-width: 100%;
+		}
+	}
+
 	img {
 		width: 60%;
 		border-radius: 20px;
@@ -63,5 +81,15 @@
 
 	video:fullscreen {
 		border-radius: 0;
+	}
+
+	@media (max-width: 550px) {
+		img {
+			width: 95%;
+		}
+
+		video {
+			width: 95%;
+		}
 	}
 </style>
