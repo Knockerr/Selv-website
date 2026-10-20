@@ -1,7 +1,10 @@
 <script>
 	import { latestTemp } from '$lib/assets/latest';
+	import Accordion from '$lib/component/baseComponent/Accordion.svelte';
 	import ClickableText from '$lib/component/baseComponent/ClickableText.svelte';
+	import Table from '$lib/component/baseComponent/Table.svelte';
 	import DownloadCard from '$lib/component/Download/DownloadCard.svelte';
+	import IllustratedFeature from '$lib/component/IllustratedFeature.svelte';
 	import { linuxSvg, winSvg } from '$lib/icons/heavyPaths.js';
 	import { onMount } from 'svelte';
 
@@ -28,6 +31,67 @@
 			>Code source</a
 		>
 	</section>
+	<section class="howToUse">
+		<h2>Comment utiliser Selv?</h2>
+		<IllustratedFeature title="Guide de capacités">
+			{#snippet illustrationSnippet()}
+				<Table>
+					<thead>
+						<tr>
+							<td>Quantité de RAM</td>
+							<td>RAM attribuable au serveur</td>
+							<td>Capacité du serveur</td>
+							<td>Nombre de joueur maximal du serveur</td>
+						</tr>
+					</thead>
+
+					<tbody>
+						<tr>
+							<td>8Go</td>
+							<td>2-4Go</td>
+							<td>Serveur vanilla</td>
+							<td>~1-10 joueurs</td>
+						</tr>
+						<tr>
+							<td>16Go</td>
+							<td>8-10Go</td>
+							<td>Serveur avec plusieurs plugins ou mods</td>
+							<td>5-20 joueurs</td>
+						</tr>
+						<tr>
+							<td>32Gp</td>
+							<td>20-25Go</td>
+							<td>Gros modpacks ou plugins lourds</td>
+							<td>40-100+ joueurs</td>
+						</tr>
+					</tbody>
+				</Table>
+			{/snippet}
+			<p>
+				Découvrez les capacités de vos serveurs en fonction de la quantité totale de RAM de votre
+				pc.
+			</p>
+			<p>
+				Note: Ces valeurs sont indicatives, d'autres facteurs comme l'utilisation de la mémoire
+				d'autres application, la charge CPU, les plugins choisis, l'optimisation, etc... <br />
+				Les estimations de nombres de joueurs maximums sont basées sur les conditions évoquées dans la
+				'capacité du serveur'.
+			</p>
+		</IllustratedFeature>
+		<IllustratedFeature title="Limites d'utilisation">
+			<p>
+				Selv n'impose aucune limite sur la création de serveurs et l'attribution d'IP de connexion
+				personnalisée. Seule l'absence d'utilisation du serveur dans les 7 joueurs suivant
+				l'attribution de l'IP ou une inactivité de 60 jours ensuite mèneront à la résiliation de
+				l'IP. Vous pourrez cependant en choisir une nouvelle (ou l'ancienne, si elle n'a pas été
+				réclamée entre temps) quand vous le souhaiterez.
+			</p>
+			<p>
+				Vous pouvez avoir jusqu'à 5 serveurs accessibles par une adresse IP personnalisée
+				simultanément, ce qui est très suffisant pour un usage domestique.
+			</p>
+		</IllustratedFeature>
+	</section>
 </div>
 
 <style>
@@ -40,6 +104,7 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
+		min-height: 80vh;
 	}
 
 	.downloadCards {
@@ -66,6 +131,12 @@
 		font-size: 4rem;
 		font-weight: 600;
 	}
+	h2 {
+		color: var(--foreground);
+		padding-top: 30px;
+		font-size: 3rem;
+		font-weight: 600;
+	}
 
 	a {
 		font-size: 1.1rem;
@@ -78,5 +149,16 @@
 		font-size: 1.2rem;
 		max-width: 40vw;
 		text-align: center;
+	}
+
+	p {
+		color: var(--foreground-alt);
+		font-size: 1.2rem;
+	}
+
+	.howToUse {
+		display: flex;
+		flex-direction: column;
+		gap: 100px;
 	}
 </style>
