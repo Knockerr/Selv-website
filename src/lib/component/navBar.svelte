@@ -1,23 +1,44 @@
 <script>
 	import { goto } from '$app/navigation';
+	import { pathDb } from '$lib/icons/pathdb';
 	import Button from './baseComponent/Button.svelte';
+	import ClickableText from './baseComponent/ClickableText.svelte';
+	import Hamburger from './baseComponent/Hamburger.svelte';
+	import Icon from './baseComponent/Icon.svelte';
 	import NavBarButton from './NavBarButton.svelte';
 	import RoundedButton from './RoundedButton.svelte';
+
+	let hamburgerRef = $state();
+	const toggleHamburger = () => {
+		hamburgerRef?.toggle();
+	};
 </script>
 
 <div class="component">
 	<div class="left">
 		<span>LOGO</span>
 		<div class="buttons">
-            <NavBarButton onclick={() => goto("/")}>Présentation</NavBarButton>
-            <NavBarButton>Documentation</NavBarButton>
-            <NavBarButton>Support</NavBarButton>
+			<NavBarButton onclick={() => goto('/')}>Présentation</NavBarButton>
+			<NavBarButton>Documentation</NavBarButton>
+			<NavBarButton>Support</NavBarButton>
 		</div>
 	</div>
 	<div class="right">
-		<RoundedButton onclick={() => goto("/downloads")}>Téléchargement</RoundedButton>
+		<div class="downloadButton">
+			<RoundedButton onclick={() => goto('/downloads')}>Téléchargement</RoundedButton>
+		</div>
 	</div>
+	<button class="hamburgerTrigger" onclick={toggleHamburger}>
+		<Icon path={pathDb.threeBars} />
+	</button>
 </div>
+
+<Hamburger bind:this={hamburgerRef} maxScreenWidth="750px">
+	<ClickableText href="/">Présentation</ClickableText>
+	<ClickableText href="/downloads">Téléchargements</ClickableText>
+	<ClickableText href="/">Documentation</ClickableText>
+	<ClickableText href="/">Support</ClickableText>
+</Hamburger>
 
 <style>
 	.component {
@@ -28,7 +49,8 @@
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
-		padding: 0 250px;
+		padding: 0 clamp(48px, 10vw, 250px);
+
 		box-sizing: border-box;
 	}
 
@@ -36,22 +58,46 @@
 		color: #ddd;
 	}
 
-    .left,
-    .right{
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        gap: 10px;
-    }
+	.left,
+	.right {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 10px;
+	}
 
-    .left{
-        gap: 100px;
-    }
+	.left {
+		gap: 100px;
+	}
 
-    .buttons {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        gap: 10px;
-    }
+	.buttons {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 10px;
+	}
+
+	.hamburgerTrigger {
+		display: flex;
+		height: fit-content;
+		width: fit-content;
+		align-items: center;
+		justify-content: center;
+	}
+
+	@media (min-width: 750px) {
+		.hamburgerTrigger {
+			display: none !important;
+		}
+	}
+
+	@media (max-width: 750px) {
+		.buttons {
+			display: none !important;
+		}
+
+		.right {
+			display: none !important;
+		}
+	}
 </style>

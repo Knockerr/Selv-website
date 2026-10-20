@@ -30,6 +30,8 @@
 	--background-dark: #090909;
 	--background-light: #121418;
 
+	--background-hamburger: var(--background-dark);
+
 	--emphasized: #6e41e2;
 
 	--dangerous: rgb(255, 45, 45);

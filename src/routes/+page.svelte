@@ -81,9 +81,9 @@
 			</div>
 			<div class="item5">
 				<FeatureItem
-					title="Légèreté"
-					icon={pathDb.wind}
-					description="NOM DU LOGICIEL est construit sur des technologies légères qui consomment peu de la puissance de votre machine pour dédier un maximum de ses capacité à vos serveurs."
+					title="Compatibilité Minecraft"
+					icon={pathDb.treeStructure}
+					description="NOM DU LOGICIEL vous permet de créer des serveurs dans toutes les versions de Minecraft et sur 4 moteurs de serveurs différents (Vanilla, Forge, Spigot, Paper). Bénéficiez d'une vaste gamme d'extensions pour votre serveur avec des mods et des plugins!"
 				/>
 			</div>
 		</div>
