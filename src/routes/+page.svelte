@@ -2,8 +2,10 @@
 	import { goto } from '$app/navigation';
 	import Badge from '$lib/component/baseComponent/Badge.svelte';
 	import Button from '$lib/component/baseComponent/Button.svelte';
+	import FaqAccordion from '$lib/component/FaqAccordion.svelte';
 	import FeatureItem from '$lib/component/FeatureItem.svelte';
 	import RoundedButton from '$lib/component/RoundedButton.svelte';
+	import SolutionsComparativeTable from '$lib/component/SolutionsComparativeTable.svelte';
 	import { pathDb } from '$lib/icons/pathdb';
 </script>
 
@@ -86,6 +88,17 @@
 			</div>
 		</div>
 		<div class="h-50"></div>
+	</section>
+	<section class="comparaisonSection">
+		<h2>Pourquoi Selv?</h2>
+		<SolutionsComparativeTable />
+	</section>
+	<section class="faqSection">
+		<h2>FAQ</h2>
+		<p>
+			Les réponses aux questions que vous pourriez avoir sur le service. Si vous avez une interrogation dont la réponse n'est pas présente ici, n'hésitez pas à la poser sur le discord!
+		</p>
+		<FaqAccordion />
 	</section>
 </div>
 
@@ -177,5 +190,29 @@
 
 	.softwareVideoOverview:fullscreen {
 		border-radius: 0;
+	}
+
+	.comparaisonSection {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.comparaisonSection h2 {
+		align-items: flex-start;
+	}
+
+	.faqSection{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.faqSection p {
+		color: var(--foreground-alt);
+		max-width: 550px;
+		align-self: center;
+		text-align: center;
+		margin-bottom: 20px;
 	}
 </style>
