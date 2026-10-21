@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite';
+import { fileURLToPath } from 'node:url';
 import adapter from '@sveltejs/adapter-node';
 import {
 	sveltekit
@@ -8,6 +9,15 @@ import {
 } from 'vite';
 
 export default defineConfig({
+	resolve: {
+		alias: {
+			'$lib': fileURLToPath(
+				new URL('./src/lib',
+					import.meta.url)
+			)
+		}
+	},
+
 	plugins: [
 		tailwindcss(),
 		sveltekit({
