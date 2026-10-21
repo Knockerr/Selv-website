@@ -6,7 +6,7 @@
 <div class="illustratedFeature">
 	<div class="textualInformations">
 		<h4 class="title">{title}</h4>
-		<p class="text">{@render children?.()}</p>
+		<span class="text">{@render children?.()}</span>
 	</div>
 	{#if illustrationSnippet}
 		{@render illustrationSnippet?.()}
