@@ -111,6 +111,12 @@
 		padding-bottom: 50px;
 	}
 
+	@media (max-width: 750px) {
+		.page {
+			gap: 100px;
+		}
+	}
+
 	section {
 		display: flex;
 		flex-direction: column;
@@ -217,7 +223,7 @@
 		}
 
 		.featuresContainer > div {
-			max-width: 80%;
+			max-width: 95%;
 		}
 	}
 

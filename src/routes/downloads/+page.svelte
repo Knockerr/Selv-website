@@ -22,14 +22,18 @@
 			<DownloadCard platformName="Windows" platformSvg={winSvg} downloadVersion={data.version} />
 			<DownloadCard platformName="Linux" platformSvg={linuxSvg} downloadVersion={data.version} />
 		</div>
-		<a
-			style="font-size: 1.1rem"
-			target="_blank"
-			href="https://github.com/Knockerr/mcPanelComplete/releases">Plus de versions</a
-		>
-		<a style="font-size: 1.1rem" target="_blank" href="https://github.com/Knockerr/mcPanelComplete"
-			>Code source</a
-		>
+		<div class="moreOptionsLinks">
+			<a
+				style="font-size: 1.1rem"
+				target="_blank"
+				href="https://github.com/Knockerr/mcPanelComplete/releases">Plus de versions</a
+			>
+			<a
+				style="font-size: 1.1rem"
+				target="_blank"
+				href="https://github.com/Knockerr/mcPanelComplete">Code source</a
+			>
+		</div>
 	</section>
 	<section class="howToUse">
 		<h2>Comment utiliser Selv?</h2>
@@ -100,6 +104,12 @@
 		flex-direction: column;
 	}
 
+	@media (max-width: 750px) {
+		.page {
+			gap: 70px;
+		}
+	}
+
 	.downloadSection {
 		display: flex;
 		flex-direction: column;
@@ -116,7 +126,7 @@
 		flex-wrap: wrap;
 	}
 
-	@media screen and (max-width: 950px) {
+	@media (max-width: 950px) {
 		.downloadCards {
 			flex-direction: column;
 			align-items: center;
@@ -125,7 +135,18 @@
 		}
 	}
 
-	
+	.moreOptionsLinks {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 5px;
+		margin-top: 15px;
+	}
+
+	.moreOptionsLinks > a {
+		text-underline-offset: 2px;
+	}
+
 	@media (max-width: 550px) {
 		h2 {
 			font-size: 2.5rem !important;
@@ -183,7 +204,11 @@
 		gap: 100px;
 	}
 
-		@media (max-width: 550px) {
+	.howToUse h2 {
+		margin-bottom: -20px;
+	}
+
+	@media (max-width: 550px) {
 		.howToUse {
 			gap: 40px;
 		}

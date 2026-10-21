@@ -28,7 +28,7 @@
 		justify-content: space-between;
 	}
 
-	@media (max-width: 550px) {
+	@media (max-width: 1200px) {
 		.illustratedFeature {
 			flex-direction: column;
 			gap: 20px;

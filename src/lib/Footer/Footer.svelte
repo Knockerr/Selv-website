@@ -61,6 +61,12 @@
 		color: var(--foreground-alt);
 	}
 
+	@media (max-width: 750px) {
+		.footerEnd > span {
+			font-size: 0.9rem !important;
+		}
+	}
+
 	span {
 		color: #ddd;
 	}

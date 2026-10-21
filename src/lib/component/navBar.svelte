@@ -12,6 +12,9 @@
 	const toggleHamburger = () => {
 		hamburgerRef?.toggle();
 	};
+	const closeHamburger = () => {
+		hamburgerRef?.close();
+	};
 </script>
 
 <div class="component">
@@ -34,10 +37,10 @@
 </div>
 
 <Hamburger bind:this={hamburgerRef} maxScreenWidth="750px">
-	<ClickableText href="/">Présentation</ClickableText>
-	<ClickableText href="/downloads">Téléchargements</ClickableText>
-	<ClickableText href="/">Documentation</ClickableText>
-	<ClickableText href="/">Support</ClickableText>
+	<ClickableText href="/" onclick={closeHamburger}>Présentation</ClickableText>
+	<ClickableText href="/downloads" onclick={closeHamburger}>Téléchargements</ClickableText>
+	<ClickableText href="/" onclick={closeHamburger}>Documentation</ClickableText>
+	<ClickableText href="/" onclick={closeHamburger}>Support</ClickableText>
 </Hamburger>
 
 <style>
@@ -49,7 +52,7 @@
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
-		padding: 0 clamp(48px, 10vw, 250px);
+		padding: 0 clamp(16px, 10vw, 250px);
 
 		box-sizing: border-box;
 	}
@@ -83,6 +86,19 @@
 		width: fit-content;
 		align-items: center;
 		justify-content: center;
+		padding: 5px;
+		border-radius: 10px;
+		transition: all 0.2s ease;
+	}
+
+	.hamburgerTrigger:hover,
+	.hamburgerTrigger:active {
+		background-color: #eeeeee19;
+		cursor: pointer;
+	}
+
+	.hamburgerTrigger:active {
+		transform: scale(0.9);
 	}
 
 	@media (min-width: 750px) {

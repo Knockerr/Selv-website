@@ -2,13 +2,16 @@
 	import { goto } from '$app/navigation';
 
 	const { href, onclick = () => {}, style, children } = $props();
+	// When both are given, onclick will be executed before the href redirection
 </script>
 
 <button
 	class="clickableText"
 	onclick={() => {
-		if (href) goto(href);
-		else onclick();
+		if (href) {
+			onclick?.();
+			goto(href);
+		} else onclick();
 	}}
 	{style}
 >

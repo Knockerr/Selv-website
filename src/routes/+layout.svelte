@@ -34,9 +34,9 @@
 		height: 100%;
 	}
 
-	@media (max-width: 550px) {
+	@media (max-width: 650px) {
 		.contentContainer {
-			width: 95dvw;
+			width: 90dvw;
 		}
 	}
 </style>

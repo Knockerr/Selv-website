@@ -72,12 +72,6 @@
 		justify-content: space-evenly;
 	}
 
-	@media screen and (max-width: 950px) {
-		.downloadCard {
-			width: 80vw;
-		}
-	}
-
 	h2 {
 		color: var(--foreground);
 		font-size: 1.75rem;

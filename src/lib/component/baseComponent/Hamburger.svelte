@@ -24,28 +24,37 @@
 	export const toggle = () => {
 		open = !open;
 	};
+
+	export const close = () => {
+		// Second function to ensure idempotency
+		open = false;
+	}
 </script>
 
 {#if open}
-	<div class="hamburger" transition:slide={{duration: 300}}>
+	<div class="hamburger" transition:slide={{ duration: 300 }}>
 		{@render children?.()}
 	</div>
 {/if}
 
 <style>
 	.hamburger {
-		position: fixed;
+		position: absolute;
+		display: flex;
+		flex-direction: column;
+		gap: 3px;
 		top: 75px;
 		left: 0;
 		width: 100dvw;
 		height: fit-content;
 		background-color: var(--background-light);
-        z-index: 99999;
-        padding: 20px;
-        padding-top: 0;
+		z-index: 99999;
+		padding: 20px;
+		padding-top: 0;
 	}
 
-    .hamburger :global(button){
-        font-size: 1.3rem;
-    }
+	.hamburger :global(button) {
+		font-size: 1.25rem;
+		text-underline-offset: 4px;
+	}
 </style>
