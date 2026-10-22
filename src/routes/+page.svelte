@@ -29,7 +29,7 @@
 			>
 		</div>
 		<span>
-			NOM DU LOGICIEL vous permet de créer des serveurs minecraft hébergés sur votre propre pc
+			Selv vous permet de créer des serveurs minecraft hébergés sur votre propre pc
 			gratuitement, sans publicités, sans abonnement et sans file d'attente.
 		</span>
 	</section>
@@ -42,7 +42,7 @@
 		</video>
 	</section>
 	<section>
-		<h2 class="featureTitle">Choisir NOM LOGICIEL</h2>
+		<h2 class="featureTitle">Choisir Selv</h2>
 		<div class="featuresContainer">
 			<div class="item1">
 				<FeatureItem
@@ -55,35 +55,35 @@
 				<FeatureItem
 					title="Simplicité"
 					icon={pathDb.user}
-					description="NOM DU LOGICIEL rend la création et la gestion de vos serveurs simple. Modifiez les paramètres de votre serveur en un clic et ne vous souciez plus des problèmes de compatiblité."
+					description="Selv rend la création et la gestion de vos serveurs simple. Modifiez les paramètres de votre serveur en un clic et ne vous souciez plus des problèmes de compatiblité."
 				/>
 			</div>
 			<div class="item3">
 				<FeatureItem
 					title="Accès distant"
 					icon={pathDb.network}
-					description="NOM DU LOGICIEL vous propose de rendre vos serveurs accessibles aisément et gratuitement via une URL personnalisée  (monserver.selv.gg). Partagez vos serveurs avec vos amis en 1 clic!"
+					description="Selv vous propose de rendre vos serveurs accessibles aisément et gratuitement via une URL personnalisée  (monserver.selv.gg). Partagez vos serveurs avec vos amis en 1 clic!"
 				/>
 			</div>
 			<div class="item4">
 				<FeatureItem
 					title="Sécurité"
 					icon={pathDb.shield}
-					description="NOM DU LOGICIEL n'ouvre aucun port sur votre réseau internet. Les données de vos serveurs sont transmises de manière sécurisée par nos serveurs et votre adresse IP n'est jamais visible par vos joueurs."
+					description="Selv n'ouvre aucun port sur votre réseau internet. Les données de vos serveurs sont transmises de manière sécurisée par nos serveurs et votre adresse IP n'est jamais visible par vos joueurs."
 				/>
 			</div>
 			<div class="item5">
 				<FeatureItem
 					title="Open-source"
 					icon={pathDb.openLock}
-					description="Le code de NOM DU LOGICIEL est accesible à tous pour garantir sa sécurité et sa gratuité. Le logiciel est par ailleurs disponible sur Windows et Linux. "
+					description="Le code de Selv est accesible à tous pour garantir sa sécurité et sa gratuité. Le logiciel est par ailleurs disponible sur Windows et Linux. "
 				/>
 			</div>
 			<div class="item5">
 				<FeatureItem
 					title="Compatibilité Minecraft"
 					icon={pathDb.treeStructure}
-					description="NOM DU LOGICIEL vous permet de créer des serveurs dans toutes les versions de Minecraft et sur 4 moteurs de serveurs différents (Vanilla, Forge, Spigot, Paper). Bénéficiez d'une vaste gamme d'extensions pour votre serveur avec des mods et des plugins!"
+					description="Selv vous permet de créer des serveurs dans toutes les versions de Minecraft et sur 4 moteurs de serveurs différents (Vanilla, Forge, Spigot, Paper). Bénéficiez d'une vaste gamme d'extensions pour votre serveur avec des mods et des plugins!"
 				/>
 			</div>
 		</div>

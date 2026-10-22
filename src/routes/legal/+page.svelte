@@ -4,7 +4,7 @@
 	<section>
 		<h2>Éditeur du site</h2>
 		<p>
-			Ce site est édité à titre non professionnel dans le cadre du projet NOM DU LOGICIEL.
+			Ce site est édité à titre non professionnel dans le cadre du projet Selv.
 			<br />
 			L'éditeur a communiqué ses informations d'identification à son hébergeur conformément aux dispositions
 			applicables. <br />

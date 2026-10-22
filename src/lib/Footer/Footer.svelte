@@ -16,13 +16,13 @@
 		</FooterSection>
 
 		<FooterSection title="Informations">
-			<ClickableText noUnderlinehref="/legal">Mentions légales</ClickableText>
+			<ClickableText noUnderline href="/legal">Mentions légales</ClickableText>
 			<ClickableText noUnderline>Confidentialité</ClickableText>
 			<ClickableText noUnderline>Licence</ClickableText>
 		</FooterSection>
 	</div>
 	<div class="footerEnd">
-		<span> © 2026 NOM LOGICIEL </span>
+		<span> © 2026 Selv </span>
 		<span
 			>Selv n’est pas affilié à Mojang ni à Microsoft. Minecraft est une marque de Mojang AB.</span
 		>
