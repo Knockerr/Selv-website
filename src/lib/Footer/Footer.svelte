@@ -1,24 +1,31 @@
 <script>
 	import { goto } from '$app/navigation';
 	import ClickableText from '$lib/component/baseComponent/ClickableText.svelte';
+	import Logo from '$lib/component/Logo.svelte';
 	import Button from '../component/baseComponent/Button.svelte';
 	import FooterSection from './FooterSection.svelte';
 </script>
 
 <div class="footer">
 	<div class="footerNav">
-		<span>LOGO</span>
+		<Logo full />
 
 		<FooterSection title="Projet">
 			<ClickableText noUnderline href="/downloads">Téléchargements</ClickableText>
-			<ClickableText noUnderline>Documentation</ClickableText>
-			<ClickableText noUnderline>Code source</ClickableText>
+			<ClickableText noUnderline href="https://docs.selvmc.com" externalUrl
+				>Documentation</ClickableText
+			>
+			<ClickableText noUnderline href="https://github.com/Knockerr/selv" externalUrl
+				>Code source</ClickableText
+			>
 		</FooterSection>
 
 		<FooterSection title="Informations">
 			<ClickableText noUnderline href="/legal">Mentions légales</ClickableText>
 			<ClickableText noUnderline>Confidentialité</ClickableText>
-			<ClickableText noUnderline>Licence</ClickableText>
+			<ClickableText noUnderline href="https://www.gnu.org/licenses/gpl-3.0.fr.html" externalUrl
+				>Licence</ClickableText
+			>
 		</FooterSection>
 	</div>
 	<div class="footerEnd">
