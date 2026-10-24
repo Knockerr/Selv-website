@@ -1,0 +1,34 @@
+---
+title: Welcome to Selv
+description: Official documentation of Selv.
+template: splash # Remove or comment out this line to display the site sidebar on this page.
+hero:
+  tagline: Welcome on the official Selv documentation.
+  image:
+    dark: '/src/assets/selv-light.svg'
+    light: '/src/assets/selv-dark.svg'
+  actions:
+    - text: Enter the docs
+      link: /overview/introduction/
+      icon: right-arrow
+    - text: Acces source code
+      link: https://github.com/Knockerr/selv
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid stagger>
+	<Card title="Technical context" icon="pencil">
+		This documentation aims to explain of how the software is structured and works if you want to
+		contribute.
+	</Card>
+	<Card title="Content" icon="document">
+		This documentation only refers to the desktop software in itself, not the website.
+	</Card>
+	<Card title="Important to know" icon="open-book">
+		I am not an experienced developer and wrote the entire code by hand. Some of my code might not
+		be optimized nor moderne and might not follow usual patterns.
+	</Card>
+</CardGrid>

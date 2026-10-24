@@ -1,0 +1,43 @@
+---
+title: Build
+description: A guide to explain how you can build Selv by yourself.
+---
+
+import { Tabs, TabItem, Code, Steps, LinkCard, Aside } from '@astrojs/starlight/components';
+
+## Introduction
+
+This page will guide you on how to build Selv by yourself.
+
+## Prerequisites:
+In order to start the app, you need to have cloned it and set it up.
+If you haven't already, follow:  
+<LinkCard 
+   href="/guides/setup/" 
+   title="Setting up" 
+   description="A guide on how to clone the Selv repository and setup its dependencies."
+/>
+
+
+## Building:
+
+You can easily build Selv by yourself using the premade build scripts (for linux and windows)
+
+
+<Steps>
+0. Make sure to be at the root of the selv/ folder and not to be in a virtual env ("(venv)" at the start of the command line). 
+   <Aside>
+      To exit a python virtual environment, run :
+      <Code code="deactivate" />
+   </Aside>
+1. Run the build script
+   ###### Windows:  
+   <Code code=".\build.ps1" />  
+   ###### Linux:  
+   <Code code="./build.sh" />
+   <Aside>
+      If your OS does not consider build.sh to be an executable file by default, run:  
+      <Code code="chmod +x build.sh" />
+   </Aside>
+
+</Steps>

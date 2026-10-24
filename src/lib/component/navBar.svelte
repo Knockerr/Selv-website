@@ -5,6 +5,7 @@
 	import ClickableText from './baseComponent/ClickableText.svelte';
 	import Hamburger from './baseComponent/Hamburger.svelte';
 	import Icon from './baseComponent/Icon.svelte';
+	import Logo from './Logo.svelte';
 	import NavBarButton from './NavBarButton.svelte';
 	import RoundedButton from './RoundedButton.svelte';
 
@@ -19,7 +20,7 @@
 
 <div class="component">
 	<div class="left">
-		<span>LOGO</span>
+		<Logo full/>
 		<div class="buttons">
 			<NavBarButton onclick={() => goto('/')}>Présentation</NavBarButton>
 			<NavBarButton>Documentation</NavBarButton>
@@ -71,6 +72,10 @@
 
 	.left {
 		gap: 100px;
+	}
+
+	img{
+		height: 40px;
 	}
 
 	.buttons {
