@@ -1,0 +1,94 @@
+---
+title: Local Development & Testing
+description: A guide to explain how you can build Selv by yourself.
+---
+
+import { Tabs, TabItem, Code, Steps, Aside, LinkCard } from '@astrojs/starlight/components';
+
+## Introduction
+
+This page will guide you on how to test Selv in a local environment.
+
+<Aside title="Important">
+   No real clean local testing environment is currently available (because of the closed-core backend and the recent release of the software, amongst other things). It is however possible to run local test as long as your modifications do not affect the external backend.  
+   A better way to test will later be made.
+</Aside>
+
+## Prerequisites:
+In order to start the app, you need to have cloned it and set it up.
+If you haven't already, follow:  
+<LinkCard 
+   href="/guides/setup/" 
+   title="Setting up" 
+   description="A guide on how to clone the Selv repository and setup its dependencies."
+/>
+
+
+## How to start the app?
+
+In development, you will need to start the local python backend and the tauri app separately.
+
+### Start the python backend:
+<Tabs>
+   <TabItem label="Windows">
+      <Steps>
+         1. Get into the backend folder  
+            From the route selv/ folder:
+            <Code code="cd .\backend" />
+
+         2. Enter the venv
+            <Code code=".\.venv\Scripts\Activate.ps1" />
+
+         3. Run the main.py file
+            <Code code="python .\main.py" />
+      </Steps>
+   </TabItem>
+
+   <TabItem label="Linux">
+      <Steps>
+         1. Get into the backend folder  
+            From the route selv/ folder:
+            <Code code="cd backend" />
+
+         2. Enter the venv
+            <Code code=".venv/bin/activate" />
+
+         3. Run the main.py file
+            <Code code="python3 main.py" />
+      </Steps>
+   </TabItem>
+</Tabs>
+
+The python backend should have started, listening 127.0.0.1:8000
+
+### Start the Tauri app:
+<Steps>
+   0. Make sure to be at the root of the selv/ folder and not to be in a virtual env ("(venv)" at the start of the command line). 
+      <Aside>
+         To exit a python virtual environment, run :
+         <Code code="deactivate" />
+      </Aside>
+
+   1. Start the app
+      <Code code="npm run tauri dev" />
+</Steps>
+
+After dev building, the app should start as a desktop application.
+
+## Troubleshooting:
+
+#### Frontend not having any information displayed  
+This could be caused by the tauri app loading before the python backend : On start, the frontend expects the backend to be started (It is launched by Tauri before the app opens and FastApi starts a lot quicker than the app). Therefor, if the frontend can't reach the backend, it will throw errors and not try to reconnect.  
+Fix: Simply reload the Tauri app (CTRL+R) to make the frontend fetch the datas again. 
+
+#### "Low-level" modifications not taking effect
+By "Low-level", I refer to the operations or the elements that are mainly managed by the OS (The taskbar icon, for example).  
+This could be caused by the OS or the Rust cargo caching some informations and not updating them.  
+Fix:  
+   1. Clean the cargo cache:  
+      <Code code="cargo clean" /> 
+      <Aside>On next start, the app will rebuild the entire app which might take a few minutes</Aside>
+
+<Aside>
+If you encounter any other issue during the local testing, do not hesitate to report it on the [discord](https://discord.selvmc.com).
+</Aside>

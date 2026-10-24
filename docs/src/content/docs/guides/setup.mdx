@@ -1,0 +1,61 @@
+---
+title: Setting up
+description: A guide on how to clone the Selv repository and setup its dependencies.
+---
+
+import { Tabs, TabItem, Code, Steps, Aside } from '@astrojs/starlight/components';
+
+## Introduction
+
+This page will guide you on how to clone the Selv repository and setup its dependencies.
+## Prerequisites
+
+In order to be able to build the Tauri application and its python backend, you will need the following :
+
+System:
+- Windows: 8 and newer
+- Linux: Various system dependencies listed [here](https://v2.tauri.app/start/prerequisites/#linux) 
+
+Other:
+- [Rust](https://rust-lang.org/tools/install/)
+- [Node.js and npm](https://nodejs.org/en/download)
+- [Python](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/install/)
+
+## Setting up:
+
+<Steps>
+
+1. Get into the folder where you want the Selv repository to be cloned
+2. Clone the repository
+
+   <Code code="git clone https://github.com/Knockerr/selv.git" />
+
+3. Get into the cloned repository
+
+   <Code code="cd ./selv" />
+
+4. Install node dependencies
+
+   <Code code="npm i" />
+
+5. Install python dependencies in a virual env.
+
+   ###### Windows:
+
+   <Code code="cd ./backend" />
+   <Code code="py -m venv .venv; .\.venv\Scripts\Activate.ps1" />
+   <Code code="python -m pip install --upgrade pip; pip install -r requirements.txt" />
+
+   ###### Linux:
+
+   <Code code="cd ./backend" />
+   <Code code="python3  -m venv .venv && source .venv/bin/activate" />
+   <Code code="python -m pip install --upgrade pip; pip install -r requirements.txt" />
+
+6. You are all set!
+</Steps>
+
+<Aside>
+If you encounter any issue during the setup, do not hesitate to report it on the [discord](https://discord.selvmc.com).
+</Aside>

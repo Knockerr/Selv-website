@@ -1,14 +1,16 @@
 <script>
 	import { goto } from '$app/navigation';
 
-	const { href, onclick = () => {}, style, children } = $props();
+	const { href, onclick = () => {}, style, children, externalUrl } = $props();
 </script>
 
 <button
 	class="clickableText"
 	onclick={() => {
-		if (href) goto(href);
-		else onclick();
+		if (href) {
+			if (externalUrl) window.location = href;
+			else goto(href);
+		} else onclick();
 	}}
 	{style}
 >
