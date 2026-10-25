@@ -1,6 +1,9 @@
-<div align="center">
+---
+title: Conditions Générales d'Utilisation
+description: Conditions Générales d'Utilisation (CGU) de Selv.
+---
 
-# Conditions Générales d'Utilisation
+<div align="center">
 
 **En vigueur au 25/10/2026**
 
@@ -12,7 +15,7 @@ Les présentes conditions générales d'utilisation (dites « **CGU** ») ont po
 
 Les présentes CGU sont accessibles sur le site à la rubrique « CGU ».
 
-Toute inscription ou utilisation du site implique l'acceptation sans aucune réserve ni restriction des présentes CGU par l’utilisateur. Lors de l'inscription sur le site via le Formulaire d’inscription, chaque utilisateur accepte expressément les présentes CGU en cochant la case précédant le texte suivant : *« J’ai lu et compris les CGU et la Politique de confidentialité, et je les accepte »*.
+Toute inscription ou utilisation du site implique l'acceptation sans aucune réserve ni restriction des présentes CGU par l’utilisateur. Lors de l'inscription sur le site via le Formulaire d’inscription, chaque utilisateur accepte expressément les présentes CGU en cochant la case précédant le texte suivant : _« J’ai lu et compris les CGU et la Politique de confidentialité, et je les accepte »_.
 
 En cas de non-acceptation des CGU stipulées dans le présent contrat, l'Utilisateur se doit de renoncer à l'accès des services proposés par le site.
 
@@ -74,18 +77,21 @@ Le pseudonyme choisi lors de l’inscription ne doit pas usurper l’identité d
 ## Article 4 : Règles d’utilisation des services distants
 
 ### 4.1 Compte et serveurs
+
 Le compte permet d’utiliser les services distants de Selv, notamment la connexion à distance (« tunnel ») qui rend un serveur Minecraft accessible depuis Internet via un sous-domaine de `selvmc.com`, sans qu’il soit nécessaire d’ouvrir de port sur la connexion de l’Utilisateur.
 
 Chaque compte peut disposer au maximum de **5 serveurs actifs simultanément**. Cette limite, ainsi que les autres limites techniques mises en place (notamment sur la fréquence des requêtes), peuvent évoluer.
 
 ### 4.2 Sous-domaines
+
 Les sous-domaines sont attribués selon l’ordre des demandes. Leur attribution ne confère aucun droit de propriété : ils restent la propriété de l’éditeur.
 
-Certains noms sont réservés et ne peuvent pas être choisis (par exemple : `api`, `www`, `mail`, `admin`, `docs`, `status` — *liste non exhaustive*).
+Certains noms sont réservés et ne peuvent pas être choisis (par exemple : `api`, `www`, `mail`, `admin`, `docs`, `status` — _liste non exhaustive_).
 
-Un sous-domaine ne doit pas usurper l’identité ou la marque d’un tiers, ni être injurieux, discriminatoire ou contraire à la loi. 
+Un sous-domaine ne doit pas usurper l’identité ou la marque d’un tiers, ni être injurieux, discriminatoire ou contraire à la loi.
 
 Le sous-domaine doit suivre le format suivant :
+
 - Ne contenir que des lettres minuscules non accentuées de **a à z**, des chiffres de **0 à 9**, et le tiret du milieu (`-`).
 - Ne peut ni commencer ni finir par un tiret du milieu (`-`).
 - La longueur doit être comprise entre **1 et 63 caractères**.
@@ -96,7 +102,9 @@ Après la fermeture d’un tunnel qui avait été activé, un délai de **60 jou
 L’éditeur peut refuser, modifier ou retirer un sous-domaine en cas de manquement aux présentes CGU.
 
 ### 4.3 Usages interdits
+
 Il est interdit d’utiliser les services distants pour :
+
 - Héberger, diffuser ou faciliter l’accès à des contenus illicites (notamment contenus pédopornographiques, apologie du terrorisme, incitation à la haine ou à la violence, contenus portant atteinte aux droits de tiers) ;
 - Harceler, menacer ou tromper d’autres personnes ;
 - Mener ou faciliter des attaques informatiques (déni de service, scan de ports, tentative d’intrusion), y compris contre l’infrastructure de Selv ;
@@ -106,11 +114,12 @@ Il est interdit d’utiliser les services distants pour :
 - Collecter ou traiter les données personnelles des joueurs en violation de la réglementation applicable.
 
 ### 4.4 Responsabilité de l’Utilisateur sur son serveur
+
 L’Utilisateur est seul responsable de son serveur Minecraft : son contenu, ses règles, ses plugins et mods, ainsi que le comportement de ses joueurs. Selv se limite à transmettre techniquement les connexions vers le serveur de l’Utilisateur, sans héberger ni contrôler son contenu.
 
 L’Utilisateur est responsable du traitement des données personnelles de ses propres joueurs (pseudonymes, adresses IP, etc.). L’éditeur n’agit à leur égard que comme prestataire technique de transit.
 
-L’éditeur n’exerce pas de modération *a priori* des serveurs, mais agit dès qu’un contenu ou un usage illicite lui est signalé à l’adresse `contact@selvmc.com`.
+L’éditeur n’exerce pas de modération _a priori_ des serveurs, mais agit dès qu’un contenu ou un usage illicite lui est signalé à l’adresse `contact@selvmc.com`.
 
 ---
 
@@ -138,7 +147,7 @@ Les services étant gratuits, leur suspension ou leur suppression n’ouvre droi
 
 Selv est un projet indépendant. Il n’est ni affilié à, ni approuvé, ni sponsorisé par Mojang Studios, Microsoft ou toute autre société détentrice de droits sur Minecraft. « Minecraft » est une marque de Mojang Studios / Microsoft.
 
-L’Utilisateur s’engage à respecter le contrat de licence utilisateur final de Minecraft (EULA) ainsi que les règles d’usage publiées par Mojang. L’exécution d’un serveur Minecraft implique l’acceptation de ce contrat de licence. 
+L’Utilisateur s’engage à respecter le contrat de licence utilisateur final de Minecraft (EULA) ainsi que les règles d’usage publiées par Mojang. L’exécution d’un serveur Minecraft implique l’acceptation de ce contrat de licence.
 
 Les logiciels de serveur proposés (par exemple Vanilla, Paper) sont des logiciels tiers, téléchargés depuis les sources officielles de leurs éditeurs et soumis à leurs propres licences, que l’Utilisateur s’engage à respecter. Selv ne garantit ni leur disponibilité, ni leur fonctionnement, ni leur compatibilité.
 
@@ -149,6 +158,7 @@ Les logiciels de serveur proposés (par exemple Vanilla, Paper) sont des logicie
 Le site assure à l'Utilisateur une collecte et un traitement d'informations personnelles dans le respect de la vie privée conformément à la loi n°78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés, ainsi qu’au Règlement (UE) 2016/679 (RGPD). Les modalités détaillées du traitement des données figurent dans la Politique de confidentialité, accessible sur le site à la rubrique « Politique de confidentialité ».
 
 En vertu de la loi Informatique et Libertés, en date du 6 janvier 1978, l'Utilisateur dispose d'un droit d'accès, de rectification, de suppression et d'opposition de ses données personnelles. L'Utilisateur exerce ce droit :
+
 - Par mail à l'adresse : `contact@selvmc.com`
 
 ---

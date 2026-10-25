@@ -1,11 +1,9 @@
-<div align="center">
-
-# Politique de Confidentialité
-### **Selv**
+---
+title: Politique de Confidentialité
+description: Politique de confidentialité de Selv.
+---
 
 *Dernière mise à jour : 25/10/2026*
-
-</div>
 
 ---
 
@@ -20,7 +18,7 @@ La présente politique de confidentialité a pour but d’informer les utilisate
 
 Cette politique complète les mentions légales et les Conditions Générales d’Utilisation consultables par les utilisateurs aux adresses suivantes :
 - **Mentions légales :** [https://selvmc.com/legal](https://selvmc.com/legal)
-- **CGU :** [https://selvmc.com/terms](https://selvmc.com/terms)
+- **CGU :** [https://docs.selvmc.com/terms](https://docs.selvmc.com/terms)
 
 ---
 
