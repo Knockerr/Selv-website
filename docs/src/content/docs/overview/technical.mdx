@@ -1,4 +1,74 @@
 ---
-title: Introduction
-description: TTT
+title: Technical overview
+description: A quick presentation of Selv's technical architecture
 ---
+
+import { Aside, Badge, Steps, Card, CardGrid } from '@astrojs/starlight/components';
+
+<Aside> 
+    This page only represents a quick technical brief, for the full details, please refer to the <a href="/developer/introduction">developer documentation</a>
+</Aside>
+
+## Selv's architecture
+Selv is built around 3 major 'blocks':  
+*Each part is more detailed further down*
+
+<CardGrid> 
+    <Card icon="window" title="Frontend">
+        Built with Tauri, the frontend represents the desktop app open on the user's computer and the interface it can interact with.
+    </Card>
+    <Card icon="setting" title="Internal backend">
+        Made with FastApi in python, the internal backend runs simultaneously with the frontend. It is this part that interacts with the Minecraft servers and the files.
+    </Card>
+</CardGrid>
+<Card icon="server" title="External backend">
+    Temporarly made with FastApi in python, the external backend runs on a remote server and handles the tunneling.
+</Card>
+
+### Full infrastructure schema:  
+<img src="/src/assets/architecture/global.png" />
+
+## Tunneling
+The tunneling system allows player to connect to the user's server easily via a customize IP address.  
+The way it works is simple:  
+<Steps>
+1. Player connection
+    The player types the address and clicks "connect".
+2. Domain identification
+    The external backend receives the request and reads the server's domain.
+3. Redirection  
+    The external backend redirects the player's connection to the server's tunnel
+4. Minecraft server answer
+    The user's server answers back, the connection is established.
+</Steps>
+
+## Which datas are transfered
+Selv's servers only transfer raw TCP packets. We therefor cannoy see any details about your servers:    
+All the user's Minecraft server's files stay on your pc locally, none is sent to the server.  
+Your Minecraft logs, worlds, plugins or mods cannot be determined by our servers.  
+The relay server only sees the connexion traffic of your players and the user.  
+  
+For more informations about the way we access your datas, please refer to our [privacy policy](../informations/terms.md).
+
+## User's network informations exposure
+The players cannot see the host's IP address or access its PC directly as port-forwarding would.  
+Our relay servers act as a transition point and the host's IP address is hidden by our server's one.  
+Port forwarding is also not needed as the connection to our servers is outgoing, nothing need to stay accessible 24/7 on your computer.
+
+## Code opening
+Not all of Selv's infrastructure is open source and some parts code is not shared publicly as of now.
+
+### What is open
+The entire desktop app, including the frontend and internal backend, are fully open-source so that anybody can verify which informations are being sent to the servers and how it works.  
+
+### What is closed
+The external backend code is currently closed-source. I want to keep this part private for multiple reasons:
+* Prevent security issues: Our infrastructure is as secured as possible and our authentication system ensures its protection. However, showing how the backend works in details might reveal some issues that could be exploited.
+* Lack of real impact: Selv is already free and its limitations are beyond what you would need for a domestic utilisation.
+* Technical feasibility: Ensuring the security of all Selv's user accross multiples forks of the backend that are not necessarly updated or well-structured would be impossible.
+  
+However, if the servers became too expensive for me to rent (as Selv doesn't makes me earn any money), I would make public the code repository with an explanation of how to replicate our infrastructure.
+
+<Aside>
+    You have a technical question that is not answered here? Feel free to open a ticket on [the discord](https://discord.selvmc.com) or send an email to contact@selvmc.com.
+</Aside>
