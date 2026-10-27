@@ -3,10 +3,6 @@ title: Politique de Confidentialité
 description: Politique de confidentialité de Selv.
 ---
 
-*Dernière mise à jour : 25/10/2026*
-
----
-
 ## Article 1 : Préambule
 
 La présente politique de confidentialité a pour but d’informer les utilisateurs du logiciel et de son site de présentation :
@@ -126,6 +122,38 @@ Les serveurs Minecraft créés par les utilisateurs sont placés sous leur seule
 
 ---
 
+### Article 3.7 : Rapports de diagnostic et de débogage
+
+Le logiciel Selv permet à l'utilisateur de générer et de télécharger des rapports de diagnostic destinés à faciliter l'identification et la résolution des problèmes techniques.
+
+**Génération et stockage local**
+
+Les rapports de diagnostic sont générés et conservés localement sur l'appareil de l'utilisateur. Selv ne transmet pas automatiquement ces rapports à l'éditeur.
+
+**Contenu des rapports**
+
+Ces rapports peuvent notamment contenir des journaux techniques, des messages d'erreur, des chemins de fichiers, des noms d'utilisateur du système, des adresses IP ou des informations relatives à la configuration du logiciel et aux serveurs Minecraft gérés par l'utilisateur. Leur contenu dépend des informations disponibles au moment de leur génération.
+
+Ces informations peuvent, dans certains cas, inclure des données à caractère personnel ou des informations confidentielles.
+
+**Transmission volontaire**
+
+L'utilisateur peut choisir de transmettre un rapport à l'éditeur de Selv afin de permettre le diagnostic et la résolution d'un problème technique. Dans ce cas, les informations contenues dans le rapport sont susceptibles d'être portées à la connaissance de l'éditeur.
+
+Il est recommandé à l'utilisateur de vérifier le contenu du rapport avant de le transmettre et de supprimer les informations personnelles ou confidentielles qui ne sont pas nécessaires à la résolution du problème.
+
+**Finalité du traitement**
+
+Les données éventuellement reçues dans le cadre de cette transmission sont utilisées pour analyser les erreurs signalées, assurer le support technique et améliorer le fonctionnement du logiciel.
+
+Les données reçues ne sont pas utilisées à d'autres fins incompatibles avec ces finalités.
+
+**Conservation**
+
+Les rapports conservés uniquement sur l'appareil de l'utilisateur restent sous son contrôle. Les rapports transmis à l'éditeur sont conservés pendant la durée nécessaire à l'analyse et à la résolution du problème, puis supprimés lorsqu'ils ne sont plus nécessaires, sous réserve des obligations légales applicables. La plateforme utilisée pour transmettre les rapports est susceptible de conserver les fichiers transmis selon ses propres termes de confidentialité. Il revient à l'utilisateur de s'assurer de prendre connaissance 
+
+---
+
 ## Article 4 : Protection des mineurs
 
 Le compte Selv est destiné aux personnes âgées d’au moins **15 ans**. Les personnes de moins de 15 ans ne peuvent créer un compte qu’avec l’autorisation préalable de leur représentant légal (parent ou titulaire de l’autorité parentale).
@@ -176,6 +204,6 @@ L’utilisateur est invité à prendre connaissance de cette Politique à chaque
 
 <div align="center">
 
-*La présente politique, éditée le 25/10/2026, a été mise à jour le 25/10/2026.*
+*La présente politique, éditée le 25/10/2026, a été mise à jour le 27/10/2026.*
 
 </div>
