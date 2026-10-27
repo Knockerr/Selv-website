@@ -2,7 +2,6 @@
 	import { onMount } from 'svelte';
 	import Icon from '../baseComponent/Icon.svelte';
 	import DownloadButton from './DownloadButton.svelte';
-	import { latestTemp } from '$lib/assets/latest';
 
 	const { platformSvg, platformName, downloadVersion } = $props();
 

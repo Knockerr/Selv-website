@@ -1,14 +1,19 @@
 <script>
-	const { onclick = () => {}, children } = $props();
+	const { onclick = () => {}, href, children } = $props();
 </script>
 
-<button {onclick}>
-	{@render children?.()}
-</button>
+{#if href}
+	<a class="navButton" {href} target="_blank">{@render children?.()}</a>
+{:else}
+	<button class="navButton" {onclick}>
+		{@render children?.()}
+	</button>
+{/if}
 
 <style>
-	button {
+	.navButton {
 		background-color: transparent;
+		text-decoration: none;
 		padding: 5px 15px;
 		color: #ddd;
 		border: 0;
@@ -18,7 +23,7 @@
 		font-weight: 500;
 	}
 
-	button:hover {
+	.navButton:hover {
 		background-color: rgba(255, 255, 255, 0.1);
 		cursor: pointer;
 	}

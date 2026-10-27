@@ -11,21 +11,16 @@
 		<Logo full />
 
 		<FooterSection title="Projet">
-			<ClickableText noUnderline href="/downloads">Téléchargements</ClickableText>
-			<ClickableText noUnderline href="https://docs.selvmc.com" externalUrl
-				>Documentation</ClickableText
-			>
-			<ClickableText noUnderline href="https://github.com/Knockerr/selv" externalUrl
-				>Code source</ClickableText
-			>
+			<a target="_blank" href="/downloads">Téléchargements</a>
+			<a target="_blank" href="https://docs.selvmc.com">Documentation</a>
+			<a target="_blank" href="https://github.com/Knockerr/selv">Code source</a>
 		</FooterSection>
 
 		<FooterSection title="Informations">
-			<ClickableText noUnderline href="/legal">Mentions légales</ClickableText>
-			<ClickableText noUnderline>Confidentialité</ClickableText>
-			<ClickableText noUnderline href="https://www.gnu.org/licenses/gpl-3.0.fr.html" externalUrl
-				>Licence</ClickableText
-			>
+			<a target="_blank" href="/legal">Mentions légales</a>
+			<a target="_blank" href="https://docs.selvmc.com/informations/terms">Confidentialité</a>
+			<a target="_blank" href="https://docs.selvmc.com/informations/cgu">Conditions d'utilisation</a>
+			<a target="_blank" href="https://github.com/Knockerr/selv/blob/main/LICENSE.md">Licence</a>
 		</FooterSection>
 	</div>
 	<div class="footerEnd">
@@ -76,5 +71,16 @@
 
 	span {
 		color: #ddd;
+	}
+
+	a {
+		color: var(--foreground);
+		text-decoration: underline;
+		display: flex;
+		flex-direction: row;
+	}
+
+	a:hover {
+		cursor: pointer;
 	}
 </style>

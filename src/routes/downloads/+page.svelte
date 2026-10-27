@@ -1,5 +1,4 @@
 <script>
-	import { latestTemp } from '$lib/assets/latest';
 	import Accordion from '$lib/component/baseComponent/Accordion.svelte';
 	import ClickableText from '$lib/component/baseComponent/ClickableText.svelte';
 	import Table from '$lib/component/baseComponent/Table.svelte';
