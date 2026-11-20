@@ -7,7 +7,7 @@
 
 	const getUrl = (urlEnd, platform = '') => {
 		const firstSeparator = platform && ['rpm'].includes(platform) ? '-' : '_';
-		return `https://github.com/Knockerr/mcPanelComplete/releases/latest/download/mcpaneltauriappsv${firstSeparator}${downloadVersion}${urlEnd}`;
+		return `https://github.com/Knockerr/mcPanelComplete/releases/latest/download/Selv${firstSeparator}${downloadVersion}${urlEnd}`;
 	};
 
 	// TODO : Make a better download system, this one is kinda hardcoded
