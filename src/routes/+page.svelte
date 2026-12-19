@@ -30,7 +30,7 @@
 		</div>
 		<span>
 			Selv vous permet de créer des serveurs minecraft hébergés sur votre propre pc
-			gratuitement, sans publicités, sans abonnement et sans file d'attente.
+			gratuitement, sans publicité, sans abonnement et sans file d'attente.
 		</span>
 	</section>
 	<section class="videoOverviewSection">
@@ -62,21 +62,21 @@
 				<FeatureItem
 					title="Accès distant"
 					icon={pathDb.network}
-					description="Selv vous propose de rendre vos serveurs accessibles aisément et gratuitement via une URL personnalisée  (monserver.selv.gg). Partagez vos serveurs avec vos amis en 1 clic!"
+					description="Selv vous propose de rendre vos serveurs accessibles aisément et gratuitement via une URL personnalisée (monserveur.selvmc.com). Partagez vos serveurs avec vos amis en 1 clic!"
 				/>
 			</div>
 			<div class="item4">
 				<FeatureItem
 					title="Sécurité"
 					icon={pathDb.shield}
-					description="Selv n'ouvre aucun port sur votre réseau internet. Les données de vos serveurs sont transmises de manière sécurisée par nos serveurs et votre adresse IP n'est jamais visible par vos joueurs."
+					description="Selv n'ouvre aucun port sur votre réseau internet. Les données de vos serveurs sont transmises de manière sécurisée par notre infrastructure et votre adresse IP n'est jamais visible par vos joueurs."
 				/>
 			</div>
 			<div class="item5">
 				<FeatureItem
 					title="Open-source"
 					icon={pathDb.openLock}
-					description="Le code de Selv est accesible à tous pour garantir sa sécurité et sa gratuité. Le logiciel est par ailleurs disponible sur Windows et Linux. "
+					description="Le code de Selv est accessible à tous pour garantir sa sécurité et sa gratuité. Le logiciel est par ailleurs disponible sur Windows et Linux. "
 				/>
 			</div>
 			<div class="item5">
@@ -164,7 +164,7 @@
 	@media (max-width: 550px) {
 		.hero {
 			font-size: 2.5rem;
-		}
+		} 
 
 		h2 {
 			font-size: 2rem !important;

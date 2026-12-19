@@ -13,7 +13,7 @@
 	{:else}
 		{#if imgSrc}
 			<img src={imgSrc} alt={imgAlt} />
-		{:else}
+		{:else if vidUrl}
 			<video controls width="100%">
 				<source src={vidUrl} type="video/mp4" />
 			</video>

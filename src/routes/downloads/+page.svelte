@@ -76,7 +76,7 @@
 			</p>
 			<p>
 				Note: Ces valeurs sont indicatives, d'autres facteurs comme l'utilisation de la mémoire
-				d'autres application, la charge CPU, les plugins choisis, l'optimisation, etc... <br />
+				par d'autres applications, la charge CPU, les plugins choisis, l'optimisation, etc... <br />
 				Les estimations de nombres de joueurs maximums sont basées sur les conditions évoquées dans la
 				'capacité du serveur'.
 			</p>
