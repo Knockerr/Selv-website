@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-  viewBox="0 0 1024 1024"
+  viewBox="-57 -57 1138 1138"
 >
-  <title>svelte-logo</title>
+  <title>Selv</title>
   <style>
-svg {
-  transform: scale(0.9);
-}
 
 .main {
   fill: #111111;

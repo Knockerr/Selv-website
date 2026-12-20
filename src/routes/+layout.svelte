@@ -1,14 +1,13 @@
 <script>
 	import './layout.css';
 	import '../app.css';
-	import favicon from '$lib/assets/favicon.svg';
 	import NavBar from '$lib/component/navBar.svelte';
 	import Footer from '$lib/Footer/Footer.svelte';
 
 	let { children } = $props();
 </script>
 
-<svelte:head><link rel="icon" href={favicon} /></svelte:head>
+<svelte:head><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></svelte:head>
 
 <div class="page">
 	<NavBar />

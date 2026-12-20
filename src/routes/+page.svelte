@@ -5,9 +5,15 @@
 	import FaqAccordion from '$lib/component/FaqAccordion.svelte';
 	import FeatureItem from '$lib/component/FeatureItem.svelte';
 	import RoundedButton from '$lib/component/RoundedButton.svelte';
+	import Seo from '$lib/component/Seo.svelte';
 	import SolutionsComparativeTable from '$lib/component/SolutionsComparativeTable.svelte';
 	import { pathDb } from '$lib/icons/pathdb';
 </script>
+
+<Seo
+	title="Selv | Créer un serveur Minecraft gratuit sur son PC"
+	description="Selv vous permet de créer et gèrer vos serveurs Minecraft sur votre propre PC : gratuit, sans pub, sans file d'attente, sans ouvrir de ports. Windows & Linux."
+/>
 
 <div class="page">
 	<section class="presentationSec">
@@ -29,8 +35,8 @@
 			>
 		</div>
 		<span>
-			Selv vous permet de créer des serveurs minecraft hébergés sur votre propre pc
-			gratuitement, sans publicité, sans abonnement et sans file d'attente.
+			Selv vous permet de créer des serveurs minecraft hébergés sur votre propre pc gratuitement,
+			sans publicité, sans abonnement et sans file d'attente.
 		</span>
 	</section>
 	<section class="videoOverviewSection">
@@ -164,7 +170,7 @@
 	@media (max-width: 550px) {
 		.hero {
 			font-size: 2.5rem;
-		} 
+		}
 
 		h2 {
 			font-size: 2rem !important;

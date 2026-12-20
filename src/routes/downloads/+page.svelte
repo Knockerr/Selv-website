@@ -4,11 +4,17 @@
 	import Table from '$lib/component/baseComponent/Table.svelte';
 	import DownloadCard from '$lib/component/Download/DownloadCard.svelte';
 	import IllustratedFeature from '$lib/component/IllustratedFeature.svelte';
+	import Seo from '$lib/component/Seo.svelte';
 	import { linuxSvg, winSvg } from '$lib/icons/heavyPaths.js';
 	import { onMount } from 'svelte';
 
 	let { data } = $props();
 </script>
+
+<Seo
+	title="Selv | Télécharger, Windows & Linux"
+	description="Téléchargez Selv, le logiciel gratuit pour créer et gérer vos serveurs Minecraft sur votre PC."
+/>
 
 <div class="page">
 	<section class="downloadSection">
@@ -75,8 +81,8 @@
 				pc.
 			</p>
 			<p>
-				Note: Ces valeurs sont indicatives, d'autres facteurs comme l'utilisation de la mémoire
-				par d'autres applications, la charge CPU, les plugins choisis, l'optimisation, etc... <br />
+				Note: Ces valeurs sont indicatives, d'autres facteurs comme l'utilisation de la mémoire par
+				d'autres applications, la charge CPU, les plugins choisis, l'optimisation, etc... <br />
 				Les estimations de nombres de joueurs maximums sont basées sur les conditions évoquées dans la
 				'capacité du serveur'.
 			</p>

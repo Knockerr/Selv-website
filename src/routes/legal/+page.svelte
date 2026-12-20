@@ -1,3 +1,7 @@
+<svelte:head>
+	<meta name="robots" content="noindex" />
+</svelte:head>
+
 <div class="page">
 	<h1>Mentions légales</h1>
 
@@ -51,7 +55,7 @@
 		padding: 20px 0;
 	}
 
-	section{
+	section {
 		display: flex;
 		flex-direction: column;
 		gap: 10px;
