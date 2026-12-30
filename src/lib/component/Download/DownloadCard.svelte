@@ -5,44 +5,39 @@
 
 	const { platformSvg, platformName, downloadVersion } = $props();
 
-	const getUrl = (urlEnd, platform = '') => {
-		const firstSeparator = platform && ['rpm'].includes(platform) ? '-' : '_';
-		return `https://github.com/Knockerr/selv/releases/latest/download/Selv${firstSeparator}${downloadVersion}${urlEnd}`;
-	};
-
 	// TODO : Make a better download system, this one is kinda hardcoded
 	const downloadLinks = $derived(
 		platformName === 'Windows'
 			? [
 					{
 						version: null,
-						url: getUrl('_x64-setup.exe', 'exe')
+						url: "https://selvmc.com/dl/windows"
 					},
 					{
 						version: '.exe',
-						url: getUrl('_x64-setup.exe', 'exe')
+						url: "https://selvmc.com/dl/windows"
 					},
 					{
 						version: '.msi',
-						url: getUrl('_x64_en-US.msi', 'msi')
+						url: "https://selvmc.com/dl/windows-msi"
 					}
 				]
 			: [
 					{
 						version: null,
-						url: getUrl('_amd64.AppImage', 'AppImage')
+						url: "https://selvmc.com/dl/linux"
 					},
 					{
 						version: 'AppImage',
-						url: getUrl('_amd64.AppImage', 'AppImage')
+						url: "https://selvmc.com/dl/linux"
 					},
 					{
 						version: '.deb',
-						url: getUrl('_amd64.deb', 'deb')
+						url: "https://selvmc.com/dl/linux-deb"
 					},
 					{
 						version: '.rpm',
-						url: getUrl('-1.x86_64.rpm', 'rpm')
+						url: "https://selvmc.com/dl/linux-rpm"
 					}
 				]
 	);
